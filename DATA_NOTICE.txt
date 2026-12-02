@@ -1,0 +1,5 @@
+The software license applies to the code only, not BdFISH content.
+This local prototype contains third-party content and unvalidated derived records.
+Do not redistribute or upload the data, package, cache or results until rights are confirmed.
+Replace placeholder author details before any release.
+Source: https://en.bdfish.org/ ; checklist reports IUCN Bangladesh 2015.

@@ -1,0 +1,11 @@
+Package: rbdfish
+Type: Package
+Title: Local Prototype for Bangladesh Fish Information
+Version: 0.1.0
+Authors@R: person("Mobassher", "Hossain", email = "mobassherhossain32@gmail.com", role = c("aut",
+           "cre"))
+Description: Queries provisional locally extracted BdFISH information, with provenance and extraction
+           coverage.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
